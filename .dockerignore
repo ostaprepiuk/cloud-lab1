@@ -1,0 +1,9 @@
+.git
+.github
+terraform
+loadtest
+docs
+tests
+__pycache__
+*.pyc
+requirements-dev.txt

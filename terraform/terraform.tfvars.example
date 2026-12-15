@@ -1,0 +1,3 @@
+# Скопіюйте у terraform.tfvars (він у .gitignore) і заповніть
+db_password = "change-me"
+alert_email = "you@example.com"

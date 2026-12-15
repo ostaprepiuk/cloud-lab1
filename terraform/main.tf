@@ -154,9 +154,13 @@ resource "aws_lb_target_group" "api" {
   vpc_id      = aws_vpc.main.id
   target_type = "ip"
 
+  # Лаба 2: за замовчуванням ALB чекає 300 с перед зняттям задачі з балансування —
+  # це сповільнює scale-in. 30 с достатньо, щоб завершити активні запити.
+  deregistration_delay = 30
+
   health_check {
     path                = "/health"
-    interval            = 30
+    interval            = 15 # лаба 2: нова задача стає healthy швидше (2 * 15 с)
     timeout             = 5
     healthy_threshold   = 2
     unhealthy_threshold = 2
@@ -177,6 +181,17 @@ resource "aws_lb_listener" "http" {
 # --- 5. ECS Fargate (Запуск контейнера) ---
 resource "aws_ecs_cluster" "main" {
   name = "petfeeder-cluster"
+
+  # Лаба 2: Container Insights дає метрики DesiredTaskCount / RunningTaskCount для дашборду
+  setting {
+    name  = "containerInsights"
+    value = "enabled"
+  }
+}
+
+resource "aws_cloudwatch_log_group" "api" {
+  name              = "/ecs/petfeeder-api"
+  retention_in_days = 7
 }
 
 resource "aws_iam_role" "ecs_task_execution_role" {
@@ -205,18 +220,42 @@ resource "aws_ecs_task_definition" "api" {
   execution_role_arn       = aws_iam_role.ecs_task_execution_role.arn
 
   container_definitions = jsonencode([{
-    name      = "api"
-    image     = "${aws_ecr_repository.api_repo.repository_url}:latest"
-    essential = true
+    name        = "api"
+    image       = "${aws_ecr_repository.api_repo.repository_url}:${var.image_tag}"
+    essential   = true
+    stopTimeout = 30 # час між SIGTERM і SIGKILL — для graceful shutdown
     portMappings = [{
       containerPort = 8000
       hostPort      = 8000
       protocol      = "tcp"
     }]
-    environment = [{
-      name  = "DATABASE_URL"
-      value = "postgresql://petfeeder:${var.db_password}@${aws_db_instance.postgres.address}:5432/petfeeder_db"
-    }]
+    environment = [
+      {
+        name  = "DATABASE_URL"
+        value = "postgresql://petfeeder:${var.db_password}@${aws_db_instance.postgres.address}:5432/petfeeder_db"
+      },
+      # Лаба 2, завдання 5: кеш читань у Redis (ElastiCache)
+      {
+        name  = "REDIS_URL"
+        value = "redis://${aws_elasticache_cluster.redis.cache_nodes[0].address}:6379/0"
+      },
+      {
+        name  = "CACHE_ENABLED"
+        value = tostring(var.cache_enabled)
+      },
+      {
+        name  = "CACHE_TTL"
+        value = tostring(var.cache_ttl_seconds)
+      }
+    ]
+    logConfiguration = {
+      logDriver = "awslogs"
+      options = {
+        awslogs-group         = aws_cloudwatch_log_group.api.name
+        awslogs-region        = var.aws_region
+        awslogs-stream-prefix = "api"
+      }
+    }
   }])
 }
 
@@ -240,6 +279,12 @@ resource "aws_ecs_service" "api" {
   }
   
   depends_on = [aws_lb_listener.http]
+
+  # Лаба 2: кількістю задач тепер керує Application Auto Scaling,
+  # тому Terraform не повинен "повертати" desired_count до 1 при кожному apply.
+  lifecycle {
+    ignore_changes = [desired_count]
+  }
 }
 
 output "ecr_repository_url" {
