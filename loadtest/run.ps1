@@ -1,4 +1,4 @@
-# Запуск навантажувального тесту однією командою (Windows PowerShell):
+﻿# Запуск навантажувального тесту однією командою (Windows PowerShell):
 #   .\loadtest\run.ps1 -Tag cache-on
 #   .\loadtest\run.ps1 -Tag cache-off -Vus 150
 # URL сервісу береться з terraform output, k6 шукається в PATH або в D:\cloud\tools\k6.

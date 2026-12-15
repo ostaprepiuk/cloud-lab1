@@ -42,5 +42,5 @@ terraform apply                       # створює Redis, дашборд, т
 2. Прогін **без кешу**: `terraform apply -var cache_enabled=false`, дочекатись деплою, `.\loadtest\run.ps1 -Tag cache-off`.
 3. Дочекатись, поки задач знову стане 1 (~15–20 хв).
 4. Прогін **з кешем**: `terraform apply -var cache_enabled=true`, `.\loadtest\run.ps1 -Tag cache-on`.
-5. Скріншоти дашборда й обох листів → `docs/img/`, цифри → таблиці в `docs/*.md` (місця позначені `⟨заповнити⟩`).
+5. Скріншоти дашборда й обох листів → `docs/img/`, цифри → таблиці в `docs/*.md`.
 6. **Після захисту: `terraform destroy`** (ElastiCache, RDS, ALB і зайві задачі платні).

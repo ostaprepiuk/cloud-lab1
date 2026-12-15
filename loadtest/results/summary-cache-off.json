@@ -1,0 +1,18 @@
+{
+  "tag": "cache-off",
+  "base_url": "http://petfeeder-alb-408217277.eu-central-1.elb.amazonaws.com",
+  "max_vus": 150,
+  "requests_total": 48643,
+  "rps_avg": 89.01605347584393,
+  "error_rate": 0.00020557942561108485,
+  "writes": 4860,
+  "reads": 43740,
+  "latency_ms": {
+    "p50": 980.8308,
+    "p95": 1555.09067,
+    "p99": 1853.8771140000006,
+    "avg": 804.0961908599402,
+    "max": 2901.0761
+  },
+  "cache_hit_rate": null
+}

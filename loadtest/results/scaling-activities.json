@@ -1,0 +1,88 @@
+﻿{
+    "ScalingActivities": [
+        {
+            "ActivityId": "6d0534a4-7c55-4697-834e-c40173fcf76b",
+            "ServiceNamespace": "ecs",
+            "ResourceId": "service/petfeeder-cluster/petfeeder-api-service",
+            "ScalableDimension": "ecs:service:DesiredCount",
+            "Description": "Setting desired count to 1.",
+            "Cause": "monitor alarm TargetTracking-service/petfeeder-cluster/petfeeder-api-service-AlarmLow-29b7d3d5-c0de-466f-a66d-34a6e7174be6 in state ALARM triggered policy petfeeder-cpu-target-tracking",
+            "StartTime": "2026-12-15T13:45:48.041000+02:00",
+            "EndTime": "2026-12-15T13:46:19.010000+02:00",
+            "StatusCode": "Successful",
+            "StatusMessage": "Successfully set desired count to 1. Change successfully fulfilled by ecs."
+        },
+        {
+            "ActivityId": "0d9e6d61-6a76-42c3-8a7d-df6e2073cb55",
+            "ServiceNamespace": "ecs",
+            "ResourceId": "service/petfeeder-cluster/petfeeder-api-service",
+            "ScalableDimension": "ecs:service:DesiredCount",
+            "Description": "Setting desired count to 2.",
+            "Cause": "monitor alarm TargetTracking-service/petfeeder-cluster/petfeeder-api-service-AlarmHigh-99332597-1e69-4a04-89f5-555c88960af7 in state ALARM triggered policy petfeeder-cpu-target-tracking",
+            "StartTime": "2026-12-15T13:24:19.801000+02:00",
+            "EndTime": "2026-12-15T13:25:24.050000+02:00",
+            "StatusCode": "Successful",
+            "StatusMessage": "Successfully set desired count to 2. Change successfully fulfilled by ecs."
+        },
+        {
+            "ActivityId": "ea23ac31-f616-49d0-8df3-a5d378630516",
+            "ServiceNamespace": "ecs",
+            "ResourceId": "service/petfeeder-cluster/petfeeder-api-service",
+            "ScalableDimension": "ecs:service:DesiredCount",
+            "Description": "Setting desired count to 1.",
+            "Cause": "monitor alarm TargetTracking-service/petfeeder-cluster/petfeeder-api-service-AlarmLow-29b7d3d5-c0de-466f-a66d-34a6e7174be6 in state ALARM triggered policy petfeeder-cpu-target-tracking",
+            "StartTime": "2026-12-15T13:13:48.084000+02:00",
+            "EndTime": "2026-12-15T13:14:19.027000+02:00",
+            "StatusCode": "Successful",
+            "StatusMessage": "Successfully set desired count to 1. Change successfully fulfilled by ecs."
+        },
+        {
+            "ActivityId": "d9dbf070-63c4-43d4-8141-52510a202aac",
+            "ServiceNamespace": "ecs",
+            "ResourceId": "service/petfeeder-cluster/petfeeder-api-service",
+            "ScalableDimension": "ecs:service:DesiredCount",
+            "Description": "Setting desired count to 2.",
+            "Cause": "monitor alarm TargetTracking-service/petfeeder-cluster/petfeeder-api-service-AlarmLow-29b7d3d5-c0de-466f-a66d-34a6e7174be6 in state ALARM triggered policy petfeeder-cpu-target-tracking",
+            "StartTime": "2026-12-15T13:07:48.044000+02:00",
+            "EndTime": "2026-12-15T13:08:23.046000+02:00",
+            "StatusCode": "Successful",
+            "StatusMessage": "Successfully set desired count to 2. Change successfully fulfilled by ecs."
+        },
+        {
+            "ActivityId": "240b6f2d-71fc-44fa-9372-26e223ce4a18",
+            "ServiceNamespace": "ecs",
+            "ResourceId": "service/petfeeder-cluster/petfeeder-api-service",
+            "ScalableDimension": "ecs:service:DesiredCount",
+            "Description": "Setting desired count to 3.",
+            "Cause": "monitor alarm TargetTracking-service/petfeeder-cluster/petfeeder-api-service-AlarmLow-29b7d3d5-c0de-466f-a66d-34a6e7174be6 in state ALARM triggered policy petfeeder-cpu-target-tracking",
+            "StartTime": "2026-12-15T13:01:48.070000+02:00",
+            "EndTime": "2026-12-15T13:02:21.087000+02:00",
+            "StatusCode": "Successful",
+            "StatusMessage": "Successfully set desired count to 3. Change successfully fulfilled by ecs."
+        },
+        {
+            "ActivityId": "25210675-6282-42ab-a1b6-4d91dcdb309c",
+            "ServiceNamespace": "ecs",
+            "ResourceId": "service/petfeeder-cluster/petfeeder-api-service",
+            "ScalableDimension": "ecs:service:DesiredCount",
+            "Description": "Setting desired count to 4.",
+            "Cause": "monitor alarm TargetTracking-service/petfeeder-cluster/petfeeder-api-service-AlarmHigh-99332597-1e69-4a04-89f5-555c88960af7 in state ALARM triggered policy petfeeder-cpu-target-tracking",
+            "StartTime": "2026-12-15T12:44:19.842000+02:00",
+            "EndTime": "2026-12-15T12:45:25.044000+02:00",
+            "StatusCode": "Successful",
+            "StatusMessage": "Successfully set desired count to 4. Change successfully fulfilled by ecs."
+        },
+        {
+            "ActivityId": "720cbe5c-1cdf-481b-b469-843c8a3b8b02",
+            "ServiceNamespace": "ecs",
+            "ResourceId": "service/petfeeder-cluster/petfeeder-api-service",
+            "ScalableDimension": "ecs:service:DesiredCount",
+            "Description": "Setting desired count to 2.",
+            "Cause": "monitor alarm TargetTracking-service/petfeeder-cluster/petfeeder-api-service-AlarmHigh-99332597-1e69-4a04-89f5-555c88960af7 in state ALARM triggered policy petfeeder-cpu-target-tracking",
+            "StartTime": "2026-12-15T12:42:19.804000+02:00",
+            "EndTime": "2026-12-15T12:42:53.836000+02:00",
+            "StatusCode": "Successful",
+            "StatusMessage": "Successfully set desired count to 2. Change successfully fulfilled by ecs."
+        }
+    ]
+}

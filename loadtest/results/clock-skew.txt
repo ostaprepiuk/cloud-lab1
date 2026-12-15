@@ -1,0 +1,1 @@
+laptop_clock_correction_sec=-117 (add to laptop times to get AWS time)

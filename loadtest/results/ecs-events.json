@@ -1,0 +1,302 @@
+﻿[
+    {
+        "id": "5624708e-7251-4f58-8e16-b20925472e29",
+        "createdAt": "2026-12-15T13:45:59.376000+02:00",
+        "message": "(service petfeeder-api-service) has reached a steady state."
+    },
+    {
+        "id": "11617cb3-9b6c-4959-9a53-5edb71c4de29",
+        "createdAt": "2026-12-15T13:45:59.322000+02:00",
+        "message": "(service petfeeder-api-service, taskSet ecs-svc/1800406057140229447) has begun draining connections on 1 tasks."
+    },
+    {
+        "id": "5b7fca8d-fbcd-4a8e-9ddc-6ca44c3cd453",
+        "createdAt": "2026-12-15T13:45:59.319000+02:00",
+        "message": "(service petfeeder-api-service) deregistered 1 targets in (target-group arn:aws:elasticloadbalancing:eu-central-1:228615802759:targetgroup/petfeeder-api-tg/30a27dd00d693bb9)"
+    },
+    {
+        "id": "43e97135-0776-4f67-b2ec-7eaa270232c5",
+        "createdAt": "2026-12-15T13:45:49.415000+02:00",
+        "message": "(service petfeeder-api-service) has stopped 1 running tasks: (task fe44e033231549f5820e59d45f11fa52)."
+    },
+    {
+        "id": "1d9e2076-3745-4237-ba2d-f367e6d97c5c",
+        "createdAt": "2026-12-15T13:24:59.287000+02:00",
+        "message": "(service petfeeder-api-service) has reached a steady state."
+    },
+    {
+        "id": "9613cce3-628e-47fc-a7de-47a9fe5e233d",
+        "createdAt": "2026-12-15T13:24:50.532000+02:00",
+        "message": "(service petfeeder-api-service) registered 1 targets in (target-group arn:aws:elasticloadbalancing:eu-central-1:228615802759:targetgroup/petfeeder-api-tg/30a27dd00d693bb9)"
+    },
+    {
+        "id": "3dca69e3-1648-44d5-adbd-f6f3ac4ac42c",
+        "createdAt": "2026-12-15T13:24:31.633000+02:00",
+        "message": "(service petfeeder-api-service) has started 1 tasks: (task fe44e033231549f5820e59d45f11fa52)."
+    },
+    {
+        "id": "58276acf-9e11-4761-9e8b-71e137234bf6",
+        "createdAt": "2026-12-15T13:17:31.907000+02:00",
+        "message": "(service petfeeder-api-service) has reached a steady state."
+    },
+    {
+        "id": "bb01c9fc-637d-49cc-a244-e80263939a20",
+        "createdAt": "2026-12-15T13:17:31.906000+02:00",
+        "message": "(service petfeeder-api-service) (deployment ecs-svc/1800406057140229447) deployment completed."
+    },
+    {
+        "id": "87e8a5b0-23ef-4ef3-b929-afdcc71c292d",
+        "createdAt": "2026-12-15T13:16:38.160000+02:00",
+        "message": "(service petfeeder-api-service, taskSet ecs-svc/8135077262645751487) has begun draining connections on 1 tasks."
+    },
+    {
+        "id": "24851158-7241-4fc7-ae99-034c06afb843",
+        "createdAt": "2026-12-15T13:16:38.156000+02:00",
+        "message": "(service petfeeder-api-service) deregistered 1 targets in (target-group arn:aws:elasticloadbalancing:eu-central-1:228615802759:targetgroup/petfeeder-api-tg/30a27dd00d693bb9)"
+    },
+    {
+        "id": "78db1e8a-49a3-4bbc-a047-0db43e4f2f5f",
+        "createdAt": "2026-12-15T13:16:27.952000+02:00",
+        "message": "(service petfeeder-api-service) has stopped 1 running tasks: (task c37edab5fe6c447b91c02e44767602fb)."
+    },
+    {
+        "id": "278006a8-49f8-4395-94d5-3a20f8348210",
+        "createdAt": "2026-12-15T13:15:46.482000+02:00",
+        "message": "(service petfeeder-api-service) registered 1 targets in (target-group arn:aws:elasticloadbalancing:eu-central-1:228615802759:targetgroup/petfeeder-api-tg/30a27dd00d693bb9)"
+    },
+    {
+        "id": "54b8cae6-8b3d-4b01-95f9-f4191a08ca01",
+        "createdAt": "2026-12-15T13:15:25.747000+02:00",
+        "message": "(service petfeeder-api-service) has started 1 tasks: (task a63a5a13b7624ed29ce3d069ba5568fa)."
+    },
+    {
+        "id": "c5e87f27-9443-4904-b329-900ab61dfba3",
+        "createdAt": "2026-12-15T13:14:01.945000+02:00",
+        "message": "(service petfeeder-api-service) has reached a steady state."
+    },
+    {
+        "id": "1e30daaa-168e-48dc-a721-7feff47d1cb2",
+        "createdAt": "2026-12-15T13:14:01.868000+02:00",
+        "message": "(service petfeeder-api-service, taskSet ecs-svc/8135077262645751487) has begun draining connections on 1 tasks."
+    },
+    {
+        "id": "bb2662b5-2ba3-45fa-b121-efc981ca6230",
+        "createdAt": "2026-12-15T13:14:01.864000+02:00",
+        "message": "(service petfeeder-api-service) deregistered 1 targets in (target-group arn:aws:elasticloadbalancing:eu-central-1:228615802759:targetgroup/petfeeder-api-tg/30a27dd00d693bb9)"
+    },
+    {
+        "id": "24e125ad-6b6d-4be2-a9d3-25f0800a6428",
+        "createdAt": "2026-12-15T13:13:51.947000+02:00",
+        "message": "(service petfeeder-api-service) has stopped 1 running tasks: (task 172968098e6d489f911d5f5c7b1384c8)."
+    },
+    {
+        "id": "2c96b1c7-ba06-4d50-a709-a0ba81cc4132",
+        "createdAt": "2026-12-15T13:08:04.804000+02:00",
+        "message": "(service petfeeder-api-service) has reached a steady state."
+    },
+    {
+        "id": "255e0b60-fcfe-4a7b-9224-97ec5d5e0592",
+        "createdAt": "2026-12-15T13:08:04.745000+02:00",
+        "message": "(service petfeeder-api-service, taskSet ecs-svc/8135077262645751487) has begun draining connections on 1 tasks."
+    },
+    {
+        "id": "fb6f5ea4-7d98-4efb-8879-aa537b4169d2",
+        "createdAt": "2026-12-15T13:08:04.741000+02:00",
+        "message": "(service petfeeder-api-service) deregistered 1 targets in (target-group arn:aws:elasticloadbalancing:eu-central-1:228615802759:targetgroup/petfeeder-api-tg/30a27dd00d693bb9)"
+    },
+    {
+        "id": "0058f09f-e62c-49ca-ba39-c7acdb56caf7",
+        "createdAt": "2026-12-15T13:07:55.338000+02:00",
+        "message": "(service petfeeder-api-service) has stopped 1 running tasks: (task db3baec0fb554d5ea88c710eb9e0e1aa)."
+    },
+    {
+        "id": "06654343-12fa-4bcf-a8fb-4a0f595df79a",
+        "createdAt": "2026-12-15T13:02:08.716000+02:00",
+        "message": "(service petfeeder-api-service) has reached a steady state."
+    },
+    {
+        "id": "09c5ee55-6829-4a15-9694-538ebbf778e7",
+        "createdAt": "2026-12-15T13:02:08.660000+02:00",
+        "message": "(service petfeeder-api-service, taskSet ecs-svc/8135077262645751487) has begun draining connections on 1 tasks."
+    },
+    {
+        "id": "7072a6f7-1d0b-4b5e-beb2-87ed83235b89",
+        "createdAt": "2026-12-15T13:02:08.655000+02:00",
+        "message": "(service petfeeder-api-service) deregistered 1 targets in (target-group arn:aws:elasticloadbalancing:eu-central-1:228615802759:targetgroup/petfeeder-api-tg/30a27dd00d693bb9)"
+    },
+    {
+        "id": "66effa95-3852-4c5d-bef1-337e0cb4fc1c",
+        "createdAt": "2026-12-15T13:01:58.940000+02:00",
+        "message": "(service petfeeder-api-service) has stopped 1 running tasks: (task 2b33ada5b48a43b5889cd7f443db19dd)."
+    },
+    {
+        "id": "58854439-3ca9-4259-ac73-5ddb39705fd2",
+        "createdAt": "2026-12-15T12:45:03.725000+02:00",
+        "message": "(service petfeeder-api-service) has reached a steady state."
+    },
+    {
+        "id": "d52ca6da-7d27-4a0c-b018-fea82a623fba",
+        "createdAt": "2026-12-15T12:44:44.325000+02:00",
+        "message": "(service petfeeder-api-service) registered 1 targets in (target-group arn:aws:elasticloadbalancing:eu-central-1:228615802759:targetgroup/petfeeder-api-tg/30a27dd00d693bb9)"
+    },
+    {
+        "id": "4e7bebce-67bd-4124-9c1b-e1a5e4f441af",
+        "createdAt": "2026-12-15T12:44:25.346000+02:00",
+        "message": "(service petfeeder-api-service) has started 2 tasks: (task 172968098e6d489f911d5f5c7b1384c8) (task c37edab5fe6c447b91c02e44767602fb)."
+    },
+    {
+        "id": "e860e1b5-5dc4-4e84-b9e0-f4f47a1f7283",
+        "createdAt": "2026-12-15T12:42:53.771000+02:00",
+        "message": "(service petfeeder-api-service) has reached a steady state."
+    },
+    {
+        "id": "ca0340cc-2d39-4329-b543-087bec5b4f68",
+        "createdAt": "2026-12-15T12:42:44.912000+02:00",
+        "message": "(service petfeeder-api-service) registered 1 targets in (target-group arn:aws:elasticloadbalancing:eu-central-1:228615802759:targetgroup/petfeeder-api-tg/30a27dd00d693bb9)"
+    },
+    {
+        "id": "e7073e11-216b-410b-91e2-7b7d06b497e7",
+        "createdAt": "2026-12-15T12:42:26.297000+02:00",
+        "message": "(service petfeeder-api-service) has started 1 tasks: (task db3baec0fb554d5ea88c710eb9e0e1aa)."
+    },
+    {
+        "id": "890b9bf6-007a-434b-a0c5-689448af407b",
+        "createdAt": "2026-12-15T12:33:50.234000+02:00",
+        "message": "(service petfeeder-api-service) has reached a steady state."
+    },
+    {
+        "id": "99a46211-44fc-4a30-8491-76c92ad9a389",
+        "createdAt": "2026-12-15T12:33:50.233000+02:00",
+        "message": "(service petfeeder-api-service) (deployment ecs-svc/8135077262645751487) deployment completed."
+    },
+    {
+        "id": "422a0145-620d-4681-b11c-c8b2a60d85ac",
+        "createdAt": "2026-12-15T12:32:48.763000+02:00",
+        "message": "(service petfeeder-api-service, taskSet ecs-svc/9118128139392739342) has begun draining connections on 1 tasks."
+    },
+    {
+        "id": "4e559a48-e12c-4bf4-b771-c370a987d680",
+        "createdAt": "2026-12-15T12:32:48.759000+02:00",
+        "message": "(service petfeeder-api-service) deregistered 1 targets in (target-group arn:aws:elasticloadbalancing:eu-central-1:228615802759:targetgroup/petfeeder-api-tg/30a27dd00d693bb9)"
+    },
+    {
+        "id": "73ee5080-e941-44be-a32d-e8c9a5eb8cee",
+        "createdAt": "2026-12-15T12:32:37.244000+02:00",
+        "message": "(service petfeeder-api-service) has stopped 1 running tasks: (task 61d072faf5ae4831a12a388595e58ab1)."
+    },
+    {
+        "id": "372e8c39-8d3f-4a04-8e94-a3846d3f7fd9",
+        "createdAt": "2026-12-15T12:31:49.944000+02:00",
+        "message": "(service petfeeder-api-service) registered 1 targets in (target-group arn:aws:elasticloadbalancing:eu-central-1:228615802759:targetgroup/petfeeder-api-tg/30a27dd00d693bb9)"
+    },
+    {
+        "id": "9fd8e57f-e513-4cd6-a612-ad5be0678eed",
+        "createdAt": "2026-12-15T12:31:22.500000+02:00",
+        "message": "(service petfeeder-api-service) has started 1 tasks: (task 2b33ada5b48a43b5889cd7f443db19dd)."
+    },
+    {
+        "id": "0600bc29-7ba5-4ea0-90c5-91fc14c15d1c",
+        "createdAt": "2026-12-15T12:30:10.938000+02:00",
+        "message": "(service petfeeder-api-service) stopped 1 pending tasks."
+    },
+    {
+        "id": "435bea35-668f-4668-9f51-729854f16fa7",
+        "createdAt": "2026-12-15T12:29:50.838000+02:00",
+        "message": "(service petfeeder-api-service) has started 1 tasks: (task 57c1712d95d04cf0840ebee348b0fdd7)."
+    },
+    {
+        "id": "0ee03c8c-921c-434a-b15c-8580bf6f6996",
+        "createdAt": "2026-12-15T12:27:34.166000+02:00",
+        "message": "(service petfeeder-api-service) has reached a steady state."
+    },
+    {
+        "id": "d470ae3f-e10b-4926-b387-638f3816f208",
+        "createdAt": "2026-12-15T12:27:34.165000+02:00",
+        "message": "(service petfeeder-api-service) (deployment ecs-svc/9118128139392739342) deployment completed."
+    },
+    {
+        "id": "ca0f1ed0-f9de-427e-bad8-6fac3f6de513",
+        "createdAt": "2026-12-15T12:26:21.357000+02:00",
+        "message": "(service petfeeder-api-service, taskSet ecs-svc/6847919263644705855) has begun draining connections on 1 tasks."
+    },
+    {
+        "id": "376cdba2-8420-4053-a3d0-4db5183b4b64",
+        "createdAt": "2026-12-15T12:26:21.354000+02:00",
+        "message": "(service petfeeder-api-service) deregistered 1 targets in (target-group arn:aws:elasticloadbalancing:eu-central-1:228615802759:targetgroup/petfeeder-api-tg/30a27dd00d693bb9)"
+    },
+    {
+        "id": "3041526f-278c-4b3c-a036-37289ea40b7c",
+        "createdAt": "2026-12-15T12:26:19.780000+02:00",
+        "message": "(service petfeeder-api-service) has stopped 1 running tasks: (task 8f740d056a244cdf8bec470b6b0a9e0f)."
+    },
+    {
+        "id": "1b203ef3-382f-42bc-91f4-17e5bb406082",
+        "createdAt": "2026-12-15T12:25:28.262000+02:00",
+        "message": "(service petfeeder-api-service) registered 1 targets in (target-group arn:aws:elasticloadbalancing:eu-central-1:228615802759:targetgroup/petfeeder-api-tg/30a27dd00d693bb9)"
+    },
+    {
+        "id": "fe43fc9e-8f6e-4762-8047-01dde1a4790a",
+        "createdAt": "2026-12-15T12:25:08.134000+02:00",
+        "message": "(service petfeeder-api-service) has started 1 tasks: (task 61d072faf5ae4831a12a388595e58ab1)."
+    },
+    {
+        "id": "194b04a5-5ff8-4e0b-a2a9-6c57edbb5ce8",
+        "createdAt": "2026-12-15T11:18:56.972000+02:00",
+        "message": "(service petfeeder-api-service) has reached a steady state."
+    },
+    {
+        "id": "94ed39bb-a766-492b-b878-5f1d1ee550f2",
+        "createdAt": "2026-12-15T11:18:56.971000+02:00",
+        "message": "(service petfeeder-api-service) (deployment ecs-svc/6847919263644705855) deployment completed."
+    },
+    {
+        "id": "4fba39ed-27ca-4fe2-997f-d8d5084fe443",
+        "createdAt": "2026-12-15T11:18:03.824000+02:00",
+        "message": "(service petfeeder-api-service, taskSet ecs-svc/3343233068613426855) has begun draining connections on 1 tasks."
+    },
+    {
+        "id": "607ada45-0b66-4fb4-b1f9-8bb59f1125dc",
+        "createdAt": "2026-12-15T11:18:03.820000+02:00",
+        "message": "(service petfeeder-api-service) deregistered 1 targets in (target-group arn:aws:elasticloadbalancing:eu-central-1:228615802759:targetgroup/petfeeder-api-tg/30a27dd00d693bb9)"
+    },
+    {
+        "id": "a35a9be9-334a-4ad7-b4a6-9bf8c2fcedfe",
+        "createdAt": "2026-12-15T11:17:53.698000+02:00",
+        "message": "(service petfeeder-api-service) has stopped 1 running tasks: (task 396ba41286ed41fe9563b895b7b66fd7)."
+    },
+    {
+        "id": "57f1d3fa-e9a3-40a8-a1e3-d90a186a2b73",
+        "createdAt": "2026-12-15T11:17:00.699000+02:00",
+        "message": "(service petfeeder-api-service) registered 1 targets in (target-group arn:aws:elasticloadbalancing:eu-central-1:228615802759:targetgroup/petfeeder-api-tg/30a27dd00d693bb9)"
+    },
+    {
+        "id": "ccc3fda5-025b-485c-93c2-8bfa73f00a9c",
+        "createdAt": "2026-12-15T11:16:40.738000+02:00",
+        "message": "(service petfeeder-api-service) has started 1 tasks: (task 8f740d056a244cdf8bec470b6b0a9e0f)."
+    },
+    {
+        "id": "6cc994d1-3130-44f1-bbd8-c0460019eaa6",
+        "createdAt": "2026-12-15T05:22:07.314000+02:00",
+        "message": "(service petfeeder-api-service) has reached a steady state."
+    },
+    {
+        "id": "17816529-7949-4e8d-bd3d-c076a97e07d5",
+        "createdAt": "2026-12-14T23:22:07.078000+02:00",
+        "message": "(service petfeeder-api-service) has reached a steady state."
+    },
+    {
+        "id": "3630383b-57d8-4aae-84fe-e99df5c28a7e",
+        "createdAt": "2026-12-14T17:22:05.095000+02:00",
+        "message": "(service petfeeder-api-service) has reached a steady state."
+    },
+    {
+        "id": "aa5aa23a-6dd5-4c3a-99af-93220961ad6e",
+        "createdAt": "2026-12-14T11:21:22.654000+02:00",
+        "message": "(service petfeeder-api-service) has reached a steady state."
+    },
+    {
+        "id": "bce29337-c48f-499a-93e9-c27f560cbe20",
+        "createdAt": "2026-12-14T05:20:37.741000+02:00",
+        "message": "(service petfeeder-api-service) has reached a steady state."
+    }
+]
